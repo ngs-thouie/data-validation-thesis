@@ -1,0 +1,19 @@
+{
+  "features": [
+    "amount",
+    "step",
+    "isFlaggedFraud",
+    "type_TRANSFER",
+    "type_CASH_OUT",
+    "type_PAYMENT",
+    "type_CASH_IN",
+    "type_DEBIT",
+    "is_merchant_dest",
+    "orig_zero_before",
+    "dest_zero_before",
+    "amount_log",
+    "hour",
+    "day"
+  ],
+  "label": "isFraud"
+}

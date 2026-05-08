@@ -1,0 +1,28 @@
+{
+  "xgboost": {
+    "val_auc": 0.9788,
+    "best_threshold": 0.55,
+    "best_f1_val": 0.6172,
+    "feature_importance": {
+      "dest_zero_before": 0.22031548619270325,
+      "type_TRANSFER": 0.1707293689250946,
+      "type_PAYMENT": 0.09321199357509613,
+      "type_CASH_OUT": 0.08177763223648071,
+      "amount_log": 0.07412628829479218,
+      "orig_zero_before": 0.06878048181533813,
+      "is_merchant_dest": 0.06866848468780518,
+      "type_CASH_IN": 0.062138061970472336,
+      "hour": 0.05857603996992111,
+      "amount": 0.051824796944856644,
+      "day": 0.03427588567137718,
+      "step": 0.015575514174997807,
+      "isFlaggedFraud": 0.0,
+      "type_DEBIT": 0.0
+    }
+  },
+  "logistic": {
+    "val_auc": 0.9635,
+    "best_threshold": 0.89,
+    "best_f1_val": 0.2484
+  }
+}

@@ -1,0 +1,4 @@
+config,theta_low,theta_high,f1,precision,recall,coverage_pct,hitl_rate_pct,hitl_per_10k,human_hrs_10k,fraud_in_queue_pct,fraud_caught
+Conservative,0.2,0.8,0.904,1.0,0.8249,95.43,4.57,457,38.1,22.72,843
+Balanced,0.3,0.7,0.8999,1.0,0.818,95.52,4.48,448,37.3,23.0,836
+Aggressive,0.4,0.6,0.8523,1.0,0.7427,97.65,2.35,235,19.6,39.85,759

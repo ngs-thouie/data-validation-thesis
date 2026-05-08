@@ -1,0 +1,2 @@
+system,precision,recall,f1,auc,tp,fp,tn,fn,hard_reject_count,hard_reject_pct,hitl_rate_pct,coverage_pct,auto_accuracy,hitl_per_10k,human_hrs_10k,fraud_in_queue_pct
+S4_Hybrid_HITL,1.0,0.8366,0.911,0.9672,855,0,79809,167,10,0.012,5.83,94.17,0.9978,583,48.6,17.92

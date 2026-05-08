@@ -1,0 +1,2 @@
+system,precision,recall,f1,auc,tp,fp,tn,fn
+S1_Rule_Only,0.8333,0.0098,0.0193,N/A,10,2,79807,1012
